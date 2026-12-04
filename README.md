@@ -17,3 +17,7 @@ sudo apt update
 sudo apt install Jenkins
 
 echo" install done"
+
+---------------------------------------------
+docker updates:
+
